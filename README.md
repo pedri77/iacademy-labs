@@ -1,34 +1,39 @@
-# IAcademy Labs
+# IAcademy Labs — Ejercicios y recursos prácticos
 
-Ejercicios y recursos de los libros de [IAcademy](https://iacedemy.com).
+Materiales complementarios para los libros de [IAcademy](https://iacedemy.com/libros/).
 
-## Libros incluidos
+## Contenido por libro
 
-| Libro | Tema | Contenido |
-|-------|------|-----------|
-| L01 IA para Abogados | IA aplicada al sector legal | Prompts, workflows, checklists |
-| L03 IA para CEOs | Estrategia IA ejecutiva | Frameworks, plantillas decision |
-| L04 IA para CFOs | IA en finanzas | Prompts financieros, dashboards |
-| L05 Marketing con IA | Marketing digital con IA | Prompts SEO, email, social |
-| L06 Construir con IA | APIs, RAG, agentes | Codigo Python, configs, pipelines |
-| L13 Automatiza tu PYME | Automatizacion sin codigo | Workflows n8n, chatbots, CRM |
+| Libro | Recursos | Tipo |
+|-------|----------|------|
+| **L01** IA para Abogados | 10 prompts | Prompts para despachos legales |
+| **L03** IA para CEOs | 5 frameworks | Plantillas estratégicas |
+| **L04** IA para CFOs | 8 prompts | Prompts financieros |
+| **L05** Marketing con IA | 10 prompts | Prompts de marketing |
+| **L06** Construir con IA | 6 scripts Python | Código ejecutable |
+| **L13** Automatiza tu PYME | 5 workflows | Configuración n8n/Make |
 
-## Estructura
+## Requisitos
 
-```
-iacademy-labs/
-  L01-ia-abogados/       prompts/ workflows/ checklists/
-  L03-ia-ceos/           frameworks/ templates/
-  L04-ia-cfos/           prompts/ dashboards/
-  L05-marketing-ia/      prompts/ templates/ scripts/
-  L06-construir-ia/      code/ configs/ examples/
-  L13-automatiza-pyme/   workflows/ chatbots/ templates/
-```
+- **Prompts (L01, L04, L05)**: Solo necesitas acceso a ChatGPT, Claude o Gemini
+- **Frameworks (L03)**: Google Sheets o Excel para las plantillas
+- **Código (L06)**: Python 3.8+, `pip install anthropic numpy`
+- **Workflows (L13)**: n8n self-hosted o Make.com free tier
 
-## Uso
+## Cómo usar
 
-Cada carpeta contiene ejercicios resueltos del solucionario del libro correspondiente. Los prompts son directamente copiables a ChatGPT, Claude o cualquier LLM.
+1. Clona el repo: `git clone https://github.com/pedri77/iacademy-labs.git`
+2. Navega al libro que te interese
+3. **Prompts**: Copia y adapta a tu caso. Modifica las variables entre corchetes.
+4. **Código**: Ejecuta con `python3 nombre.py`
+5. **Workflows**: Sigue los pasos y nodos indicados en n8n
 
-## Autor
+## Recursos
 
-David Moya Garcia - [iacedemy.com](https://iacedemy.com)
+- [IAcademy Libros](https://iacedemy.com/libros/) — Comprar los libros
+- [MalwareIntel Academy](https://github.com/pedri77/malwareintel-academy) — Ejercicios de reverse engineering
+- [Compliance Templates](https://github.com/pedri77/compliance-templates) — Plantillas compliance
+
+## Licencia
+
+MIT License
